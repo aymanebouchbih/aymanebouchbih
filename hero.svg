@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1224"/><stop offset="1" stop-color="#172e50"/></linearGradient><linearGradient id="accent"><stop stop-color="#58d6e7"/><stop offset="1" stop-color="#7b8cff"/></linearGradient></defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <path d="M0 300 L1200 300 M0 301 L1200 301" stroke="#ffffff" stroke-opacity=".08"/>
+  <circle cx="1006" cy="170" r="182" fill="none" stroke="#72d8ed" stroke-opacity=".12" stroke-width="1"/><circle cx="1006" cy="170" r="137" fill="none" stroke="#72d8ed" stroke-opacity=".2" stroke-width="1"/><circle cx="1006" cy="170" r="92" fill="none" stroke="#72d8ed" stroke-opacity=".28" stroke-width="1"/>
+  <path d="M802 272 L1114 48 M849 292 L1162 68" fill="none" stroke="url(#accent)" stroke-opacity=".32" stroke-width="2"/>
+  <rect x="895" y="93" width="224" height="151" rx="14" fill="#101d35" stroke="#589ac1" stroke-opacity=".55"/>
+  <circle cx="919" cy="116" r="4" fill="#58d6e7"/><circle cx="934" cy="116" r="4" fill="#7b8cff"/><circle cx="949" cy="116" r="4" fill="#536783"/>
+  <path d="M917 139 H1097 M917 164 H1032 M917 183 H1072 M917 202 H1004" stroke="#9dc6df" stroke-opacity=".36" stroke-width="5" stroke-linecap="round"/>
+  <rect x="917" y="218" width="74" height="5" rx="2.5" fill="url(#accent)"/>
+  <circle cx="84" cy="65" r="5" fill="#58d6e7"/><text x="102" y="71" fill="#9bbed5" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">PROFIL / PROJETS</text>
+  <text x="78" y="155" fill="#f5f9ff" font-family="Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1">Aymane Bouchbih</text>
+  <rect x="82" y="181" width="52" height="4" rx="2" fill="url(#accent)"/>
+  <text x="150" y="187" fill="#c6d9e8" font-family="Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="2">WEB  /  APPLICATIONS DE GESTION</text>
+  <text x="82" y="259" fill="#83a9c3" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">JAVA   ·   TYPESCRIPT   ·   JAVASCRIPT</text>
+  <text x="82" y="325" fill="#6f90ab" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">CONCEVOIR  ·  CONSTRUIRE  ·  AMÉLIORER</text>
+</svg>
